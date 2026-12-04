@@ -6,7 +6,7 @@ Curious builder across hardware, software, and everything in between
 
 ## 🔧 What I Build
 
-I like understanding how things work at every layer — from transistors to test frameworks to full applications. My projects span digital hardware design in VHDL, automated verification tools in Python, and software systems in Java and C. I'm drawn to problems where I get to dig into the "why," not just the "how."
+I like understanding how things work at every layer; from transistors to test frameworks to full applications. My projects span digital hardware design in VHDL, automated verification tools in Python, and software systems in Java and C. I'm drawn to problems where I get to dig into the "why," not just the "how."
 
 ---
 
